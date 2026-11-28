@@ -1,6 +1,14 @@
 **BeeColPy**
 ============
 
+> **Deprecation notice:** BeeColPy is deprecated and no longer actively
+> maintained. Although the package remains stable and available,
+> its development has been superseded by
+> [Tyrannis Optimizer](https://pypi.org/project/tyrannis/),
+> the successor to BeeColPy. All users are encouraged to migrate
+> to Tyrannis Optimizer for continued development, new features,
+> and broader optimization capabilities.
+
 BeeColPy is a module for function optimization through artificial bee colony
 algorithm, a method developed by Karaboga [1], a variant of classical
 particle swarm optimization.
