@@ -27,7 +27,7 @@ setuptools.setup(
     url="https://github.com/renard162/BeeColPy",
     packages=setuptools.find_packages(),
     classifiers=[
-        "Development Status :: 5 - Production/Stable",
+        "Development Status :: 7 - Inactive",
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
