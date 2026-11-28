@@ -6,12 +6,22 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="beecolpy",
-    version="2.3.2",
-    license='MIT',
+    version="2.3.3",
+    license="MIT",
     author="Samuel Carlos Pessoa Oliveira",
     author_email="samuelcpoliveira@gmail.com",
     description="Artificial Bee Colony solver",
-    keywords = ['PSO', 'ABC', 'Bee', 'Colony', 'Binary', 'Angle Modulated', 'Solver', 'Optimize', 'metaheuristic'],
+    keywords=[
+        "PSO",
+        "ABC",
+        "Bee",
+        "Colony",
+        "Binary",
+        "Angle Modulated",
+        "Solver",
+        "Optimize",
+        "metaheuristic",
+    ],
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/renard162/BeeColPy",
@@ -22,6 +32,6 @@ setuptools.setup(
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
     ],
-    install_requires=['numpy'],
-    python_requires='>=3.0'
+    install_requires=["numpy"],
+    python_requires=">=3.0",
 )
